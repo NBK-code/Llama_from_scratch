@@ -1,0 +1,127 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtualenvs / envs
+.env
+.venv/
+venv/
+env/
+ENV/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Byte-compiled / C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+*.whl
+
+# PyInstaller
+#  Usually these files are written by a python script from a template
+*.manifest
+*.spec
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# mypy / pylance
+.mypy_cache/
+.pyre/
+.pytype/
+
+# Jupyter
+.ipynb_checkpoints
+*.ipynb
+
+# VSCode / editor settings
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and runtime files
+*.log
+logs/
+run_logs/
+tmp/
+temp/
+
+# Checkpoints, model weights and large binary artifacts
+# (Don't accidentally commit downloaded/large model shards or saved weights.)
+*.pt
+*.pth
+*.ckpt
+*.bin
+consolidated.*.pth
+checkpoints/
+saved_weights/
+weights/
+models/
+**/consolidated.*.pth
+
+# Tokenizer & downloaded artifacts
+tokenizer.model
+tokenizer_checklist.chk
+tokenizer.json
+vocab.json
+merges.txt
+
+# Hugging Face / datasets / cache
+# (local dataset / cache folders often large — ignore by default)
+dataset_cache/
+data/
+hf_data_cache/
+.cache/
+transformers_cache/
+huggingface_hub/
+# Note: user-specific caches (outside repo) are usually in ~/.cache/huggingface, etc.
+
+# SentencePiece training artifacts
+*.model
+*.vocab
+*.model.*
+*.spm
+
+# Docker / environment
+docker-compose.override.yml
+.env.*.local
+
+# Sensitive files
+*.pem
+*.key
+*.crt
+secrets.* 
+*.secret
+.env.local
+
+# Notebook checkpoints and outputs
+*.nbconvert.ipynb
+output/
+
+# Tensorboard
+runs/
+tb_logs/
+tensorboard_logs/
+
+# Misc
+*.orig
+*.rej
+*.swp
+*~ 
+
+# Allowlist (if you want to track some model files manually, remove these lines)
+# !saved_weights/README.md
+# !tokenizer.model
